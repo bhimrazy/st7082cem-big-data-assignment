@@ -30,7 +30,7 @@ The rule's PR-AUC is its average precision, because a yes-or-no rule has no curv
 |---|---|
 | [`notebooks/`](notebooks) | Six PySpark notebooks, saved with their outputs |
 | [`outputs/`](outputs) | The result tables that the notebooks write, one folder per notebook |
-| [`tableau/`](tableau) | Two Tableau workbooks, images of every chart, and a [guide](tableau/chart-guide.md) to each one |
+| [`tableau/`](tableau) | Two Tableau workbooks and images of every chart |
 | [`docker/`](docker), [`compose.yaml`](compose.yaml), [`spark-defaults.conf`](spark-defaults.conf) | The Spark and JupyterLab setup |
 | [`data/`](data) | Where the dataset goes; it is too large to store here |
 
