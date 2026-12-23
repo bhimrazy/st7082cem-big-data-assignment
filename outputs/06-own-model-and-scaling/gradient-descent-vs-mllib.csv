@@ -1,0 +1,3 @@
+method,iterations,seconds,objective,gradient_length,validation_pr_auc
+Gradient descent (this notebook),498,239.1,0.4802522499677686,1.0050685294999506e-06,0.6848475295608377
+MLlib (L-BFGS),169,15.6,0.4802522496121612,6.340114343546145e-07,0.6848484809594065

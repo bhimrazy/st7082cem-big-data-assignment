@@ -1,0 +1,15 @@
+feature,missing_approved_pct,missing_denied_pct,gap_pct
+loan_to_value_ratio,6.48,21.11,14.63
+log_property_value,2.61,9.03,6.42
+tract_population,0.45,5.1,4.65
+tract_minority_population_percent,0.45,5.1,4.65
+ffiec_msa_md_median_family_income,0.45,5.1,4.65
+tract_to_msa_income_percentage,0.45,5.1,4.65
+tract_owner_occupied_units,0.45,5.1,4.65
+tract_one_to_four_family_homes,0.45,5.1,4.65
+tract_median_age_of_housing_units,0.46,5.1,4.64
+dti_value,5.85,8.67,2.82
+loan_term,0.1,2.26,2.16
+log_income,6.1,6.63,0.53
+log_loan_amount,0.0,0.0,0.0
+total_units_order,0.0,0.0,0.0

@@ -1,0 +1,40 @@
+feature,importance,variable
+dti_value,0.18214978007697866,dti_value
+state_code,0.14792745297130708,state_code
+aus_1,0.0857772246141433,aus_1
+loan_purpose,0.06817249544854657,loan_purpose
+loan_to_value_ratio,0.05886531108488745,loan_to_value_ratio
+loan_type,0.053536770413793025,loan_type
+applicant_credit_score_type,0.04691016486448682,applicant_credit_score_type
+log_property_value,0.03252906522630409,log_property_value
+log_income,0.029111402859368415,log_income
+log_loan_amount,0.027143681007604843,log_loan_amount
+co_applicant_credit_score_type,0.02614326585551309,co_applicant_credit_score_type
+tract_minority_population_percent,0.022989600029141927,census tract (7 fields)
+loan_term,0.021752849218289565,loan_term
+income_missing,0.02017197752795052,log_income
+submission_of_application,0.019605000524050113,submission_of_application
+property_value_missing,0.01833490821836693,log_property_value
+dti_missing,0.014874550540590219,dti_value
+construction_method,0.01141326352450898,construction_method
+tract_one_to_four_family_homes,0.010778149238746131,census tract (7 fields)
+tract_to_msa_income_percentage,0.00923188139180673,census tract (7 fields)
+ffiec_msa_md_median_family_income,0.008791420933517785,census tract (7 fields)
+lien_status,0.00860340862148776,lien_status
+tract_population,0.007866898620784237,census tract (7 fields)
+tract_median_age_of_housing_units,0.0077432300815605155,census tract (7 fields)
+manufactured_home_land_property_interest,0.007028880293477335,manufactured_home_land_property_interest
+ltv_missing,0.006987072028796683,loan_to_value_ratio
+tract_missing,0.0068198366064072275,census tract (7 fields)
+occupancy_type,0.006678118804670094,occupancy_type
+tract_owner_occupied_units,0.006513455213364221,census tract (7 fields)
+loan_term_missing,0.0055434760347062365,loan_term
+total_units_order,0.005284600257143484,total_units_order
+has_co_applicant,0.00348517847320086,has_co_applicant
+balloon_payment,0.0032263226558730215,balloon_payment
+manufactured_home_secured_property_type,0.003049898409860301,manufactured_home_secured_property_type
+interest_only_payment,0.002630982174789338,interest_only_payment
+conforming_loan_limit,0.000946366992255349,conforming_loan_limit
+other_nonamortizing_features,0.0008067278207488033,other_nonamortizing_features
+negative_amortization,0.00036974858967951115,negative_amortization
+housing_age_zero,0.00020558275129271128,census tract (7 fields)

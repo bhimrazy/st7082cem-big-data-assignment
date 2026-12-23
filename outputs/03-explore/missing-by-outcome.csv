@@ -1,0 +1,21 @@
+outcome,field,missing_pct
+Approved,Debt-to-income ratio,5.86
+Denied,Debt-to-income ratio,8.66
+Approved,Income,5.58
+Denied,Income,4.58
+Approved,Interest rate,0.25
+Denied,Interest rate,100.0
+Approved,Loan term,0.1
+Denied,Loan term,2.26
+Approved,Loan-to-value ratio,6.48
+Denied,Loan-to-value ratio,21.0
+Approved,Origination charges,7.35
+Denied,Origination charges,100.0
+Approved,Property value,2.62
+Denied,Property value,9.01
+Approved,Rate spread,2.78
+Denied,Rate spread,100.0
+Approved,Total loan costs,8.57
+Denied,Total loan costs,100.0
+Approved,Tract minority share,0.45
+Denied,Tract minority share,5.1

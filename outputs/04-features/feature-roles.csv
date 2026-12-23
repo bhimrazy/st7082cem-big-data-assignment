@@ -1,0 +1,48 @@
+column,role
+loan_type,categorical
+loan_purpose,categorical
+lien_status,categorical
+occupancy_type,categorical
+construction_method,categorical
+conforming_loan_limit,categorical
+negative_amortization,categorical
+interest_only_payment,categorical
+balloon_payment,categorical
+other_nonamortizing_features,categorical
+manufactured_home_secured_property_type,categorical
+manufactured_home_land_property_interest,categorical
+state_code,categorical
+has_co_applicant,categorical
+aus_1,process
+applicant_credit_score_type,process
+co_applicant_credit_score_type,process
+submission_of_application,process
+initially_payable_to_institution,excluded: leaks the outcome
+log_income,numeric
+log_loan_amount,numeric
+log_property_value,numeric
+loan_to_value_ratio,numeric
+dti_value,numeric
+loan_term,numeric
+total_units_order,numeric
+tract_population,numeric
+tract_minority_population_percent,numeric
+ffiec_msa_md_median_family_income,numeric
+tract_to_msa_income_percentage,numeric
+tract_owner_occupied_units,numeric
+tract_one_to_four_family_homes,numeric
+tract_median_age_of_housing_units,numeric
+income_missing,missing flag
+ltv_missing,missing flag
+property_value_missing,missing flag
+dti_missing,missing flag
+loan_term_missing,missing flag
+tract_missing,missing flag
+housing_age_zero,flag
+derived_race,audit only
+derived_ethnicity,audit only
+derived_sex,audit only
+applicant_age,audit only
+applicant_age_order,audit only
+lei,audit only
+county_code,audit only

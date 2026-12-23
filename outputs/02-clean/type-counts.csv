@@ -1,0 +1,7 @@
+spark_type,group,count
+boolean,boolean,2
+double,number (double),15
+int,category code (integer),59
+int,count (integer),8
+string,band label,4
+string,text,11

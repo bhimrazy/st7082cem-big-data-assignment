@@ -1,0 +1,107 @@
+column,spark_type,group
+activity_year,int,count (integer)
+lei,string,text
+derived_msa_md,string,text
+state_code,string,text
+county_code,string,text
+census_tract,string,text
+conforming_loan_limit,string,text
+derived_loan_product_type,string,text
+derived_dwelling_category,string,text
+derived_ethnicity,string,text
+derived_race,string,text
+derived_sex,string,text
+action_taken,int,category code (integer)
+purchaser_type,int,category code (integer)
+preapproval,int,category code (integer)
+loan_type,int,category code (integer)
+loan_purpose,int,category code (integer)
+lien_status,int,category code (integer)
+reverse_mortgage,int,category code (integer)
+open_end_line_of_credit,int,category code (integer)
+business_or_commercial_purpose,int,category code (integer)
+loan_amount,double,number (double)
+loan_to_value_ratio,double,number (double)
+interest_rate,double,number (double)
+rate_spread,double,number (double)
+hoepa_status,int,category code (integer)
+total_loan_costs,double,number (double)
+total_points_and_fees,double,number (double)
+origination_charges,double,number (double)
+discount_points,double,number (double)
+lender_credits,double,number (double)
+loan_term,int,count (integer)
+prepayment_penalty_term,int,count (integer)
+intro_rate_period,int,count (integer)
+negative_amortization,int,category code (integer)
+interest_only_payment,int,category code (integer)
+balloon_payment,int,category code (integer)
+other_nonamortizing_features,int,category code (integer)
+property_value,double,number (double)
+construction_method,int,category code (integer)
+occupancy_type,int,category code (integer)
+manufactured_home_secured_property_type,int,category code (integer)
+manufactured_home_land_property_interest,int,category code (integer)
+total_units,string,band label
+multifamily_affordable_units,double,number (double)
+income,double,number (double)
+debt_to_income_ratio,string,band label
+applicant_credit_score_type,int,category code (integer)
+co_applicant_credit_score_type,int,category code (integer)
+applicant_ethnicity_1,int,category code (integer)
+applicant_ethnicity_2,int,category code (integer)
+applicant_ethnicity_3,int,category code (integer)
+applicant_ethnicity_4,int,category code (integer)
+applicant_ethnicity_5,int,category code (integer)
+co_applicant_ethnicity_1,int,category code (integer)
+co_applicant_ethnicity_2,int,category code (integer)
+co_applicant_ethnicity_3,int,category code (integer)
+co_applicant_ethnicity_4,int,category code (integer)
+co_applicant_ethnicity_5,int,category code (integer)
+applicant_ethnicity_observed,int,category code (integer)
+co_applicant_ethnicity_observed,int,category code (integer)
+applicant_race_1,int,category code (integer)
+applicant_race_2,int,category code (integer)
+applicant_race_3,int,category code (integer)
+applicant_race_4,int,category code (integer)
+applicant_race_5,int,category code (integer)
+co_applicant_race_1,int,category code (integer)
+co_applicant_race_2,int,category code (integer)
+co_applicant_race_3,int,category code (integer)
+co_applicant_race_4,int,category code (integer)
+co_applicant_race_5,int,category code (integer)
+applicant_race_observed,int,category code (integer)
+co_applicant_race_observed,int,category code (integer)
+applicant_sex,int,category code (integer)
+co_applicant_sex,int,category code (integer)
+applicant_sex_observed,int,category code (integer)
+co_applicant_sex_observed,int,category code (integer)
+applicant_age,string,band label
+co_applicant_age,string,band label
+applicant_age_above_62,boolean,boolean
+co_applicant_age_above_62,boolean,boolean
+submission_of_application,int,category code (integer)
+initially_payable_to_institution,int,category code (integer)
+aus_1,int,category code (integer)
+aus_2,int,category code (integer)
+aus_3,int,category code (integer)
+aus_4,int,category code (integer)
+aus_5,int,category code (integer)
+denial_reason_1,int,category code (integer)
+denial_reason_2,int,category code (integer)
+denial_reason_3,int,category code (integer)
+denial_reason_4,int,category code (integer)
+tract_population,int,count (integer)
+tract_minority_population_percent,double,number (double)
+ffiec_msa_md_median_family_income,double,number (double)
+tract_to_msa_income_percentage,double,number (double)
+tract_owner_occupied_units,int,count (integer)
+tract_one_to_four_family_homes,int,count (integer)
+tract_median_age_of_housing_units,int,count (integer)
+reporting_exempt,boolean,derived
+is_denied,int,derived
+has_co_applicant,boolean,derived
+dti_value,double,derived
+dti_order,int,derived
+applicant_age_order,int,derived
+total_units_order,int,derived

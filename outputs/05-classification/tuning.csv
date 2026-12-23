@@ -1,0 +1,13 @@
+model,settings,train_rows,fit_seconds,optimiser_iterations,train_pr_auc,valid_pr_auc
+Logistic regression,"regParam=0.0001, maxIter=100",4404418,115.0,86.0,0.6856,0.6852
+Logistic regression,"regParam=0.001, maxIter=100",4404418,74.1,59.0,0.6855,0.6851
+Logistic regression,"regParam=0.01, maxIter=100",4404418,50.0,39.0,0.6836,0.6833
+Decision tree,maxDepth=6,1201238,4.0,,0.6604,0.658
+Decision tree,maxDepth=10,1201238,5.1,,0.7301,0.7263
+Decision tree,maxDepth=14,1201238,8.3,,0.7495,0.742
+Random forest,"maxDepth=8, numTrees=60",1201238,58.1,,0.6882,0.6864
+Random forest,"maxDepth=12, numTrees=60",1201238,130.1,,0.7322,0.7275
+Random forest,"maxDepth=16, numTrees=60",1201238,644.1,,0.7522,0.7437
+Gradient-boosted trees,"maxDepth=5, maxIter=120",1201238,169.0,,0.7632,0.7584
+Gradient-boosted trees,"maxDepth=7, maxIter=120",1201238,189.6,,0.789,0.775
+Gradient-boosted trees,"maxDepth=9, maxIter=120",1201238,282.7,,0.8167,0.7827

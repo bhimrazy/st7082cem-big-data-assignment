@@ -1,0 +1,61 @@
+factor,level,level_order,applications,denied,denial_rate_pct
+Debt-to-income,<20%,1.0,293303,76267,26.0
+Debt-to-income,20%-<30%,2.0,797455,112743,14.14
+Debt-to-income,30%-<36%,3.0,851891,108183,12.7
+Debt-to-income,36,4.0,169243,20879,12.34
+Debt-to-income,37,5.0,178311,21721,12.18
+Debt-to-income,38,6.0,188106,22841,12.14
+Debt-to-income,39,7.0,198867,24689,12.41
+Debt-to-income,40,8.0,208853,25344,12.13
+Debt-to-income,41,9.0,215571,26454,12.27
+Debt-to-income,42,10.0,235931,29140,12.35
+Debt-to-income,43,11.0,227590,28330,12.45
+Debt-to-income,44,12.0,262331,33448,12.75
+Debt-to-income,45,13.0,201116,27411,13.63
+Debt-to-income,46,14.0,196175,27625,14.08
+Debt-to-income,47,15.0,201629,28098,13.94
+Debt-to-income,48,16.0,216083,30784,14.25
+Debt-to-income,49,17.0,307482,38799,12.62
+Debt-to-income,50%-60%,18.0,612592,209836,34.25
+Debt-to-income,>60%,19.0,323476,290681,89.86
+Debt-to-income,Missing,99.0,404861,112188,27.71
+Income,<50k,1.0,617836,288184,46.64
+Income,50-100k,2.0,2082821,478304,22.96
+Income,100-150k,3.0,1410149,226966,16.1
+Income,150-250k,4.0,1118841,143099,12.79
+Income,250k+,5.0,670176,73142,10.91
+Income,Missing,6.0,391043,85766,21.93
+Lien,First lien,,5434164,1035948,19.06
+Lien,Subordinate lien,,856702,259513,30.29
+Loan amount,<100k,1.0,1070038,388450,36.3
+Loan amount,100-200k,2.0,1223557,334024,27.3
+Loan amount,200-400k,3.0,2307510,365264,15.83
+Loan amount,400-750k,4.0,1310218,163398,12.47
+Loan amount,750k+,5.0,379543,44325,11.68
+Loan purpose,Home purchase,,3662642,531981,14.52
+Loan purpose,Cash-out refinance,,1127883,357462,31.69
+Loan purpose,Refinance,,913210,175339,19.2
+Loan purpose,Other purpose,,382895,155020,40.49
+Loan purpose,Home improvement,,202009,74628,36.94
+Loan purpose,Not applicable,,2227,1031,46.3
+Loan type,Conventional,,4399016,914280,20.78
+Loan type,FHA,,1150482,260847,22.67
+Loan type,VA,,696607,114528,16.44
+Loan type,USDA,,44761,5806,12.97
+Loan-to-value,<60,1.0,1114867,255695,22.94
+Loan-to-value,60-80,2.0,1378818,262386,19.03
+Loan-to-value,80-90,3.0,1089011,179476,16.48
+Loan-to-value,90-95,4.0,407745,67638,16.59
+Loan-to-value,95-100,5.0,1437972,195709,13.61
+Loan-to-value,100+,6.0,266714,62474,23.42
+Loan-to-value,Missing,7.0,595739,272083,45.67
+Occupancy,Principal residence,,6024174,1244721,20.66
+Occupancy,Investment property,,137493,29322,21.33
+Occupancy,Second residence,,129199,21418,16.58
+Underwriting system (AUS),Desktop Underwriter,,2560477,315236,12.31
+Underwriting system (AUS),Not applicable,,1939023,711451,36.69
+Underwriting system (AUS),Loan Product Advisor,,996825,89088,8.94
+Underwriting system (AUS),TOTAL Scorecard,,616894,129421,20.98
+Underwriting system (AUS),Internal system,,97913,31331,32.0
+Underwriting system (AUS),Other,,47355,15818,33.4
+Underwriting system (AUS),GUS,,32379,3116,9.62

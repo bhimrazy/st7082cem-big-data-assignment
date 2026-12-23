@@ -1,0 +1,24 @@
+name: hmda-coursework
+
+services:
+  spark:
+    # Spark 4.3 + JupyterLab image, built from ./docker.
+    build: ./docker
+    image: hadoop-lab-notebook
+    deploy:
+      resources:
+        limits:
+          # Docker Desktop has 5 GB; this leaves room for the Docker VM itself.
+          memory: 4608m
+    environment:
+      # Shown in each notebook's first cell, so screenshots identify the machine's user.
+      HOST_USER: ${USER:-unknown}
+    ports:
+      # Jupyter runs without a token, so it is reachable only from this machine.
+      - "127.0.0.1:8888:8888"
+      - "127.0.0.1:4040:4040"
+    volumes:
+      - ./notebooks:/lab/notebooks
+      - ./data:/lab/data
+      - ./outputs:/lab/outputs
+      - ./spark-defaults.conf:/opt/spark/conf/spark-defaults.conf:ro

@@ -1,0 +1,10 @@
+step,filter,rows,denied,denial_rate_pct
+1,All records,13543606,2115090,
+2,Decided (approved or denied),9360942,2115090,22.59
+3,No exempt fields,9062198,2074717,22.89
+4,No preapproval request,8867928,2074717,23.4
+5,Not a reverse mortgage,8831275,2069962,23.44
+6,Not an open-end line of credit,6835523,1398580,20.46
+7,Not for a business purpose,6304491,1305887,20.71
+8,1 to 4 units,6304311,1305826,20.71
+9,Applicant is a person,6290866,1295461,20.59

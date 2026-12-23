@@ -1,0 +1,4 @@
+split,rows,denial_rate_pct
+train,4404418,20.6
+test,1257627,20.58
+valid,628821,20.56

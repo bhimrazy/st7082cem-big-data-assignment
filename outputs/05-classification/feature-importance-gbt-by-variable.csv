@@ -1,0 +1,27 @@
+variable,importance
+dti_value,0.19702433061756888
+state_code,0.14792745297130708
+aus_1,0.0857772246141433
+census tract (7 fields),0.08094005486662148
+loan_purpose,0.06817249544854657
+loan_to_value_ratio,0.06585238311368413
+loan_type,0.053536770413793025
+log_property_value,0.050863973444671015
+log_income,0.049283380387318936
+applicant_credit_score_type,0.04691016486448682
+loan_term,0.0272963252529958
+log_loan_amount,0.027143681007604843
+co_applicant_credit_score_type,0.02614326585551309
+submission_of_application,0.019605000524050113
+construction_method,0.01141326352450898
+lien_status,0.00860340862148776
+manufactured_home_land_property_interest,0.007028880293477335
+occupancy_type,0.006678118804670094
+total_units_order,0.005284600257143484
+has_co_applicant,0.00348517847320086
+balloon_payment,0.0032263226558730215
+manufactured_home_secured_property_type,0.003049898409860301
+interest_only_payment,0.002630982174789338
+conforming_loan_limit,0.000946366992255349
+other_nonamortizing_features,0.0008067278207488033
+negative_amortization,0.00036974858967951115

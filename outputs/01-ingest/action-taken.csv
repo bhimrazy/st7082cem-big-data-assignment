@@ -1,0 +1,9 @@
+action_taken,count,meaning,share_pct
+1,6827891,Loan originated,50.41
+2,417961,"Approved, not accepted",3.09
+3,2115090,Application denied,15.62
+4,1710723,Withdrawn by applicant,12.63
+5,695006,Closed for incompleteness,5.13
+6,1578064,Purchased loan,11.65
+7,50499,Preapproval request denied,0.37
+8,148372,"Preapproval request approved, not accepted",1.1

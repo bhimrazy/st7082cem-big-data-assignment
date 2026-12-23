@@ -1,0 +1,79 @@
+first,second,correlation
+Tract owner-occupied homes,Tract 1-4 family homes,0.851
+Tract population,Tract owner-occupied homes,0.77
+Tract population,Tract 1-4 family homes,0.714
+Property value,Income,0.661
+Loan amount,Property value,0.618
+Loan amount,Loan term,0.531
+Loan amount,Income,0.525
+Property value,Area median income,0.45
+Property value,Tract income percentage,0.4
+Income,Tract income percentage,0.346
+Income,Debt-to-income ratio,-0.339
+Tract income percentage,Tract owner-occupied homes,0.31
+Loan-to-value ratio,Loan term,0.309
+Tract population,Tract housing age,-0.295
+Income,Area median income,0.292
+Loan amount,Area median income,0.27
+Tract minority share,Tract income percentage,-0.265
+Loan amount,Tract income percentage,0.263
+Property value,Loan-to-value ratio,-0.253
+Loan amount,Loan-to-value ratio,0.239
+Tract minority share,Tract owner-occupied homes,-0.238
+Tract income percentage,Tract housing age,-0.223
+Tract owner-occupied homes,Tract housing age,-0.217
+Loan-to-value ratio,Debt-to-income ratio,0.181
+Tract minority share,Tract 1-4 family homes,-0.177
+Tract population,Tract income percentage,0.163
+Tract 1-4 family homes,Tract housing age,-0.154
+Tract population,Tract minority share,0.129
+Property value,Tract population,0.125
+Property value,Tract housing age,-0.119
+Debt-to-income ratio,Tract minority share,0.114
+Property value,Tract owner-occupied homes,0.113
+Tract population,Area median income,0.113
+Loan-to-value ratio,Tract income percentage,-0.112
+Loan amount,Tract housing age,-0.109
+Property value,Loan term,0.109
+Tract income percentage,Tract 1-4 family homes,0.106
+Loan-to-value ratio,Area median income,-0.1
+Area median income,Tract 1-4 family homes,-0.094
+Loan amount,Tract population,0.092
+Tract minority share,Area median income,0.092
+Income,Tract housing age,-0.091
+Income,Tract owner-occupied homes,0.083
+Income,Tract population,0.075
+Loan-to-value ratio,Tract minority share,0.073
+Loan amount,Tract owner-occupied homes,0.071
+Debt-to-income ratio,Loan term,0.069
+Debt-to-income ratio,Tract income percentage,-0.068
+Income,Loan term,0.066
+Area median income,Tract owner-occupied homes,0.063
+Income,Tract minority share,-0.051
+Debt-to-income ratio,Tract population,0.042
+Loan term,Tract minority share,0.04
+Loan amount,Debt-to-income ratio,0.034
+Loan term,Area median income,0.034
+Debt-to-income ratio,Tract housing age,-0.03
+Loan term,Tract housing age,-0.028
+Loan-to-value ratio,Tract population,0.023
+Loan-to-value ratio,Tract owner-occupied homes,-0.022
+Loan-to-value ratio,Tract housing age,-0.022
+Property value,Debt-to-income ratio,-0.021
+Loan term,Tract population,0.019
+Tract minority share,Tract housing age,-0.019
+Income,Loan-to-value ratio,0.018
+Loan term,Tract income percentage,0.015
+Area median income,Tract housing age,0.015
+Loan amount,Tract minority share,0.006
+Loan term,Tract owner-occupied homes,-0.006
+Debt-to-income ratio,Tract 1-4 family homes,0.005
+Tract income percentage,Area median income,-0.005
+Property value,Tract minority share,-0.004
+Debt-to-income ratio,Tract owner-occupied homes,-0.004
+Income,Tract 1-4 family homes,-0.003
+Debt-to-income ratio,Area median income,0.003
+Loan term,Tract 1-4 family homes,-0.003
+Loan amount,Tract 1-4 family homes,0.002
+Loan-to-value ratio,Tract 1-4 family homes,0.002
+Property value,Tract 1-4 family homes,-0.001

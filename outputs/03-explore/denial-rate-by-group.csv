@@ -1,0 +1,26 @@
+group,level,level_order,applications,denied,denial_rate_pct
+Age,<25,1.0,285835,54147,18.94
+Age,25-34,2.0,1456276,228903,15.72
+Age,35-44,3.0,1558126,299221,19.2
+Age,45-54,4.0,1228505,273413,22.26
+Age,55-64,5.0,960964,228072,23.73
+Age,65-74,6.0,568427,144336,25.39
+Age,>74,7.0,232733,67369,28.95
+Ethnicity,Not Hispanic or Latino,,4404997,824167,18.71
+Ethnicity,Ethnicity Not Available,,895562,236376,26.39
+Ethnicity,Hispanic or Latino,,809465,204031,25.21
+Ethnicity,Joint,,179453,30491,16.99
+Ethnicity,Free Form Text Only,,1389,396,28.51
+Race,White,,4110879,736689,17.92
+Race,Race Not Available,,999953,266009,26.6
+Race,Black or African American,,571935,184858,32.32
+Race,Asian,,373956,58115,15.54
+Race,Joint,,153740,24807,16.14
+Race,American Indian or Alaska Native,,49461,15800,31.94
+Race,2 or more minority races,,16497,4924,29.85
+Race,Native Hawaiian or Other Pacific Islander,,13699,3966,28.95
+Race,Free Form Text Only,,746,293,39.28
+Sex,Joint,,2263519,345893,15.28
+Sex,Male,,2178063,470017,21.58
+Sex,Female,,1433579,355112,24.77
+Sex,Sex Not Available,,415705,124439,29.93

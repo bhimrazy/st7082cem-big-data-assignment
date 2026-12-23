@@ -1,0 +1,12 @@
+# The CSV and Parquet files are too large for git.
+data/*
+!data/README.md
+
+spark-warehouse/
+metastore_db/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Tableau recovery files
+tableau/.~*
